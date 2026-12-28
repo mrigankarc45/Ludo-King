@@ -1,0 +1,6 @@
+{
+  "name": "Ludo King Offline",
+  "description": "Classic Ludo King offline board game featuring the iconic royal interface, Play with Friends pass-and-play mode, and manual dice outcome controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

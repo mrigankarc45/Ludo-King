@@ -1,0 +1,303 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fredoka", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100dvh;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    overflow: hidden;
+    overscroll-behavior: none;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Authentic Ludo King glossy button bevels & sheen */
+.lk-btn-gold {
+  background: linear-gradient(180deg, #ffe766 0%, #ffc400 45%, #e69500 100%);
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.72),
+    inset 0 -3px 0 rgba(162, 87, 0, 0.55),
+    0 5px 0 #8a4b00,
+    0 8px 18px rgba(0, 0, 0, 0.42);
+}
+
+.lk-btn-gold:active {
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.55),
+    inset 0 -2px 0 rgba(162, 87, 0, 0.55),
+    0 2px 0 #8a4b00,
+    0 4px 10px rgba(0, 0, 0, 0.35);
+}
+
+.lk-btn-green {
+  background: linear-gradient(180deg, #6ef27d 0%, #24c63a 48%, #0e9421 100%);
+  box-shadow:
+    inset 0 2px 2px rgba(255, 255, 255, 0.65),
+    inset 0 -3px 0 rgba(6, 92, 18, 0.6),
+    0 5px 0 #075912,
+    0 10px 22px rgba(0, 0, 0, 0.45);
+}
+
+.lk-btn-green:active {
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.5),
+    inset 0 -2px 0 rgba(6, 92, 18, 0.55),
+    0 2px 0 #075912,
+    0 5px 12px rgba(0, 0, 0, 0.4);
+}
+
+.lk-btn-blue {
+  background: linear-gradient(180deg, #4cc3ff 0%, #168be8 48%, #095ab5 100%);
+  box-shadow:
+    inset 0 2px 2px rgba(255, 255, 255, 0.6),
+    inset 0 -3px 0 rgba(5, 53, 120, 0.6),
+    0 5px 0 #043273,
+    0 8px 18px rgba(0, 0, 0, 0.4);
+}
+
+.lk-btn-blue:active {
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.5),
+    inset 0 -2px 0 rgba(5, 53, 120, 0.6),
+    0 2px 0 #043273,
+    0 4px 10px rgba(0, 0, 0, 0.35);
+}
+
+.lk-btn-orange {
+  background: linear-gradient(180deg, #ffc157 0%, #f58216 48%, #cc5400 100%);
+  box-shadow:
+    inset 0 2px 2px rgba(255, 255, 255, 0.62),
+    inset 0 -3px 0 rgba(128, 43, 0, 0.6),
+    0 5px 0 #7a2900,
+    0 8px 18px rgba(0, 0, 0, 0.4);
+}
+
+.lk-btn-orange:active {
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.5),
+    inset 0 -2px 0 rgba(128, 43, 0, 0.6),
+    0 2px 0 #7a2900,
+    0 4px 10px rgba(0, 0, 0, 0.35);
+}
+
+.lk-btn-purple {
+  background: linear-gradient(180deg, #d77cff 0%, #9b30d9 48%, #6d10a8 100%);
+  box-shadow:
+    inset 0 2px 2px rgba(255, 255, 255, 0.55),
+    inset 0 -3px 0 rgba(72, 7, 117, 0.65),
+    0 5px 0 #480775,
+    0 8px 18px rgba(0, 0, 0, 0.4);
+}
+
+.lk-btn-purple:active {
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.45),
+    inset 0 -2px 0 rgba(72, 7, 117, 0.65),
+    0 2px 0 #480775,
+    0 4px 10px rgba(0, 0, 0, 0.35);
+}
+
+.lk-btn-red {
+  background: linear-gradient(180deg, #ff7070 0%, #e62626 48%, #a80d0d 100%);
+  box-shadow:
+    inset 0 2px 2px rgba(255, 255, 255, 0.58),
+    inset 0 -3px 0 rgba(107, 5, 5, 0.6),
+    0 5px 0 #660606,
+    0 8px 18px rgba(0, 0, 0, 0.4);
+}
+
+.lk-panel-royal {
+  background: linear-gradient(180deg, #164ea3 0%, #0d3273 100%);
+  border: 3px solid #f7c948;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 240, 175, 0.45),
+    0 18px 40px rgba(0, 0, 0, 0.55);
+}
+
+.lk-text-shadow {
+  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.45), 0 3px 6px rgba(0, 0, 0, 0.28);
+}
+
+@keyframes lk-dice-tumble {
+  0% {
+    transform: scale(1) rotate(0deg);
+  }
+  18% {
+    transform: scale(1.18) rotate(-28deg);
+  }
+  38% {
+    transform: scale(0.92) rotate(32deg);
+  }
+  58% {
+    transform: scale(1.14) rotate(-22deg);
+  }
+  78% {
+    transform: scale(0.96) rotate(14deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+.animate-lk-dice-tumble {
+  animation: lk-dice-tumble 0.46s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes lk-token-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.95;
+  }
+  50% {
+    transform: scale(1.24);
+    opacity: 0.55;
+  }
+}
+
+.animate-lk-token-pulse {
+  animation: lk-token-pulse 0.85s ease-in-out infinite;
+}
+
+@keyframes lk-active-glow {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.72;
+    transform: scale(1.03);
+  }
+}
+
+.animate-lk-active-glow {
+  animation: lk-active-glow 1.1s ease-in-out infinite;
+}
+
+@keyframes lk-shine {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+  }
+  35%, 100% {
+    transform: translateX(260%) skewX(-22deg);
+  }
+}
+
+.lk-shine-bar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 38%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.38), transparent);
+  animation: lk-shine 3.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes lk-toast-in {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 12px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
+.animate-lk-toast-in {
+  animation: lk-toast-in 0.18s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes lk-pop-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-lk-pop-in {
+  animation: lk-pop-in 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes lk-hop-shadow {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.75) translateY(-6px);
+  }
+}
+
+.animate-lk-hop {
+  animation: lk-hop-shadow 0.16s ease-out;
+}
+
+@keyframes lk-arrow-nudge-left {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(8px);
+  }
+}
+
+@keyframes lk-arrow-nudge-right {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(-8px);
+  }
+}
+
+.animate-lk-arrow-left {
+  animation: lk-arrow-nudge-left 0.72s ease-in-out infinite;
+}
+
+.animate-lk-arrow-right {
+  animation: lk-arrow-nudge-right 0.72s ease-in-out infinite;
+}
+
+/* Exact Ludo King pinkish dice pod interior + golden rim */
+.lk-dice-pod-box {
+  background: linear-gradient(180deg, #fae2e2 0%, #f1c4c4 52%, #e8adad 100%);
+  border: 3px solid #f7ea7c;
+  box-shadow:
+    inset 0 2px 5px rgba(130, 50, 50, 0.25),
+    0 3px 10px rgba(0, 0, 0, 0.35);
+}
+
+.lk-dice-pod-pin {
+  background: linear-gradient(180deg, #0b75cc 0%, #06529a 100%);
+  border: 2px solid #f7ea7c;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.35);
+}
+
+/* Exact bottom-left circular golden menu button from screenshot */
+.lk-menu-orb {
+  background: linear-gradient(180deg, #1b78d6 0%, #0d4b9c 100%);
+  border: 4px solid #f4b71a;
+  box-shadow:
+    0 0 0 2px #7a4b00,
+    inset 0 2px 3px rgba(255, 255, 255, 0.38),
+    0 6px 16px rgba(0, 0, 0, 0.5);
+}
+

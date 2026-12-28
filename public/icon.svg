@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1766c4" />
+      <stop offset="100%" stop-color="#082d6b" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff499" />
+      <stop offset="50%" stop-color="#ffc800" />
+      <stop offset="100%" stop-color="#c97d00" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)" />
+  <rect x="66" y="138" width="380" height="314" rx="44" fill="#ffffff" stroke="#ffe47a" stroke-width="14" />
+  <!-- 4 Classic Ludo King Quadrants -->
+  <rect x="86" y="158" width="166" height="133" rx="20" fill="#ee1c24" />
+  <rect x="260" y="158" width="166" height="133" rx="20" fill="#009e42" />
+  <rect x="86" y="299" width="166" height="133" rx="20" fill="#0086c9" />
+  <rect x="260" y="299" width="166" height="133" rx="20" fill="#fad400" />
+  <!-- Inner white pin dots -->
+  <circle cx="169" cy="224" r="34" fill="#ffffff" />
+  <circle cx="169" cy="224" r="19" fill="#ee1c24" />
+  <circle cx="343" cy="224" r="34" fill="#ffffff" />
+  <circle cx="343" cy="224" r="19" fill="#009e42" />
+  <circle cx="169" cy="365" r="34" fill="#ffffff" />
+  <circle cx="169" cy="365" r="19" fill="#0086c9" />
+  <circle cx="343" cy="365" r="34" fill="#ffffff" />
+  <circle cx="343" cy="365" r="19" fill="#fad400" />
+  <!-- Golden Royal Crown -->
+  <path d="M 164 146 L 146 72 L 206 108 L 256 48 L 306 108 L 366 72 L 348 146 Z" fill="url(#gold)" stroke="#6e3a00" stroke-width="10" stroke-linejoin="round" />
+  <rect x="164" y="136" width="184" height="26" rx="10" fill="url(#gold)" stroke="#6e3a00" stroke-width="9" />
+  <circle cx="256" cy="46" r="14" fill="#ee1c24" stroke="#6e3a00" stroke-width="6" />
+</svg>
